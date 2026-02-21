@@ -26,6 +26,13 @@ namespace Online_Shpping_App_Using_New_Stack.Services
             return product == null ? null : MapToDto(product);
         }
 
+        public async Task<IEnumerable<ProductDto>> GetByCategoryIdAsync(int categoryId)
+        {
+            var products = await _repository.GetByCategoryIdAsync(categoryId);
+
+            return products.Select(MapToDto);
+        }
+
         public async Task CreateAsync(CreateProductDto dto)
         {
             var product = new Product
