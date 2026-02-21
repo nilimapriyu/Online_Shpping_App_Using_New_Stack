@@ -1,0 +1,6 @@
+@Online_Shpping_App_Using_New_Stack_HostAddress = http://localhost:5178
+
+GET {{Online_Shpping_App_Using_New_Stack_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
